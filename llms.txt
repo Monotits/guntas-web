@@ -1,0 +1,24 @@
+# Güntaş Yapay Zekâ Mühendisliği
+
+> İzmir merkezli yapay zekâ mühendisliği firması. 20–250 çalışanlı sanayi işletmelerinde zaman kaybettiren süreçleri yerinde inceler, yapay zekâ ile otomatikleştirir ve kazancı ölçerek raporlar. Kurucular: Buğra Günay ve Can Tuntaş.
+
+## Hizmetler
+- Keşif ve süreç raporu: İki haftalık, sabit fiyatlı yerinde inceleme. Hangi işe haftada kaç saat gittiği, hangisinin otomasyona uygun olduğu ve beklenen kazanç.
+- Kurulum: En değerli 2–3 sürecin mevcut ERP (Logo, Mikro, Netsis), e-posta ve dosyalara bağlanarak otomatikleştirilmesi; 4–8 hafta.
+- Bakım ve büyütme: Aylık izleme, iyileştirme ve yeni süreç ekleme.
+
+## Veri güvenliği
+- Bulut, hibrit veya tamamen yerel (şirketin kendi sunucusunda çalışan açık kaynak model) kurulum seçenekleri.
+- Hangi işin yerel modelde ne doğrulukla çalıştığı kurulumdan önce müşterinin verisiyle test edilir.
+
+## Sektörler
+- Makine ve otomotiv yan sanayi, gıda ve tarım ihracatı, lojistik ve gümrük, tekstil ve hazır giyim.
+- Bölge: İzmir (Atatürk OSB, Kemalpaşa, Torbalı, Aliağa) ve Manisa.
+
+## Sayfalar
+- [Ana sayfa](https://guntasmuhendislik.com.tr/): Hizmetler, yöntem, veri güvenliği, ekip, sık sorulan sorular, iletişim.
+- [Logomuzun anlamı](https://guntasmuhendislik.com.tr/logo.html): Beş uzmanlık alanı ve isim hikâyesi.
+
+## İletişim
+- E-posta: info@guntasmuhendislik.com.tr
+- Ücretsiz ön görüşme ve sektöre özel otomasyon analizi.
