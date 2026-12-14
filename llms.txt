@@ -2,10 +2,15 @@
 
 > İzmir merkezli yapay zekâ mühendisliği firması. 20–250 çalışanlı sanayi işletmelerinde zaman kaybettiren süreçleri yerinde inceler, yapay zekâ ile otomatikleştirir ve kazancı ölçerek raporlar. Kurucular: Buğra Günay ve Can Tuntaş.
 
+## Yaklaşım
+- Hazır paket yok: her çözüm kişiye, sektöre ve probleme özel geliştirilir.
+- Önce şirketteki en büyük sürtünme noktası tespit edilir, çözülür ve kazanç ölçülür; işe yaradıysa sıradaki probleme geçilir.
+
 ## Hizmetler
-- Keşif ve süreç raporu: İki haftalık, sabit fiyatlı yerinde inceleme. Hangi işe haftada kaç saat gittiği, hangisinin otomasyona uygun olduğu ve beklenen kazanç.
-- Kurulum: En değerli 2–3 sürecin mevcut ERP (Logo, Mikro, Netsis), e-posta ve dosyalara bağlanarak otomatikleştirilmesi; 4–8 hafta.
-- Bakım ve büyütme: Aylık izleme, iyileştirme ve yeni süreç ekleme.
+- Ücretsiz sektör analiz raporu: İlk başvuruda, firmaya göre hazırlanmış güncel rapor (sektörün ortak sorunları ve uygulanabilir çözümler).
+- En büyük sürtünmenin tespiti: İki haftalık, sabit fiyatlı yerinde inceleme.
+- Geliştirme ve ölçüm: Çözümün mevcut ERP (Logo, Mikro, Netsis), e-posta ve dosyalara bağlanarak kurulması ve önce/sonra ölçümü; 4–8 hafta.
+- Sıradaki problem: Aylık izleme, iyileştirme ve şirketteki bir sonraki soruna geçiş.
 
 ## Veri güvenliği
 - Bulut, hibrit veya tamamen yerel (şirketin kendi sunucusunda çalışan açık kaynak model) kurulum seçenekleri.
